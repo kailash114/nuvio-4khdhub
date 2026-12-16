@@ -635,13 +635,18 @@ function getStreams(tmdbId, type, season, episode) {
                 url: link.url
               });
               return __spreadProps(__spreadValues({}, card), {
-                url: link.url,
-                provider: "4khdhub",
-                behaviorHints: {
-                  bingeGroup: `4khdhub-${link.source}`
-                }
-              });
-            });
+  url: link.url,
+  provider: "4khdhub",
+  headers: {
+    "Referer": "https://hubcloud.ist",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+  },
+  behaviorHints: {
+    bingeGroup: `4khdhub-${link.source}`,
+    notWebReady: true
+  }
+});
+  });
           }
           return [];
         } catch (err) {
