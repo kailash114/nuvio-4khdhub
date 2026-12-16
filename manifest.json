@@ -1,0 +1,14 @@
+{
+  "id": "custom.4khdhub.lol",
+  "version": "1.0.0",
+  "name": "4KHDHub Official (LOL)",
+  "description": "Direct scraper for 4khdhub.lol Hindi & Dual Audio streams",
+  "providers": [
+    {
+      "id": "4khdhub_lol",
+      "name": "4KHDHub (Hindi/Multi)",
+      "type": ["movie", "series"],
+      "script": "./4khdhub.js"
+    }
+  ]
+}
